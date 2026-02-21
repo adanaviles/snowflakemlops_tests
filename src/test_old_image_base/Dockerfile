@@ -1,0 +1,1 @@
+FROM registry.snowflakecomputing.com/snowflake/images/snowflake_images/st_plat/runtime/x86/runtime_image/snowbooks:1.9.2-py312
